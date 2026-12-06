@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Reference Analysis"
+  short_description: "Evidence-based analysis of short-form videos: hook, structure, pacing"
+  default_prompt: "Use $video-reference-analysis to analyse this video and tell me what to test in my own work."

@@ -1,0 +1,30 @@
+# Analysis outputs and working frames
+runs/
+ref-analysis/
+frames/
+sheetA.jpg
+sheetB.jpg
+evidence.md
+ANALYSIS.md
+
+# Media: never commit videos or frames of videos you did not make
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Local and editor files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
